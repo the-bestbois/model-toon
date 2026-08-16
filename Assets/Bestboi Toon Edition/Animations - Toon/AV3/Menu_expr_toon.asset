@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Menu_expr_toon
+  m_EditorClassIdentifier: 
+  controls:
+  - name: Happy
+    icon: {fileID: 2800000, guid: 6a910fd794b22294da2f935d3f02964f, type: 3}
+    type: 102
+    parameter:
+      name: ExpressionChoice
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Sad
+    icon: {fileID: 2800000, guid: 27e706478892e114c8b36cc539294b5d, type: 3}
+    type: 102
+    parameter:
+      name: ExpressionChoice
+    value: 2
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Shocked
+    icon: {fileID: 2800000, guid: dda78a81b6d551f44823c8e43d86ec38, type: 3}
+    type: 102
+    parameter:
+      name: ExpressionChoice
+    value: 3
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Angry
+    icon: {fileID: 2800000, guid: f68a1bf4f23938049953d7cfe3c698c4, type: 3}
+    type: 102
+    parameter:
+      name: ExpressionChoice
+    value: 4
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Blep
+    icon: {fileID: 2800000, guid: 81dcdbc776ac7dc4e859b94f0eb6a662, type: 3}
+    type: 102
+    parameter:
+      name: Blep
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
