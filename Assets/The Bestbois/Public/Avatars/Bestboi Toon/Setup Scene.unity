@@ -227,11 +227,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2993637084050199508, guid: 0fe4215eaed366b4f9a54d06e114805f, type: 3}
       propertyPath: m_Name
-      value: Toon Bestboi
-      objectReference: {fileID: 0}
-    - target: {fileID: 2993637084050199508, guid: 0fe4215eaed366b4f9a54d06e114805f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
+      value: Bestboi Toon PC
       objectReference: {fileID: 0}
     - target: {fileID: 4658847186510636865, guid: 0fe4215eaed366b4f9a54d06e114805f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -329,10 +325,6 @@ PrefabInstance:
     - target: {fileID: 4364010554535032, guid: 2cd7c2d73a12a214b930125a1ca4ed33, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4364010554535032, guid: 2cd7c2d73a12a214b930125a1ca4ed33, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

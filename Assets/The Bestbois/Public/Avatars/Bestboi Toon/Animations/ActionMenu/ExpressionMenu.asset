@@ -12,17 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
   m_Name: ExpressionMenu
   m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: 4881b3f8a0afec944bb7eb42a63b1710, type: 2}
   controls:
-  - name: Emotes
-    icon: {fileID: 2800000, guid: e764895084a42dc45bd59865e4718be4, type: 3}
-    type: 103
-    parameter:
-      name: 
-    value: 1
-    style: 0
-    subMenu: {fileID: 11400000, guid: e3196a853828f0149b820ac5cfbf0772, type: 2}
-    subParameters: []
-    labels: []
   - name: Body controls
     icon: {fileID: 0}
     type: 103
@@ -33,6 +24,16 @@ MonoBehaviour:
     subMenu: {fileID: 11400000, guid: 2981b89c4a834b340b94c0edc64eaad3, type: 2}
     subParameters: []
     labels: []
+  - name: Emotes
+    icon: {fileID: 2800000, guid: e764895084a42dc45bd59865e4718be4, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: e3196a853828f0149b820ac5cfbf0772, type: 2}
+    subParameters: []
+    labels: []
   - name: Expressions
     icon: {fileID: 2800000, guid: e8d7793c51693d64e833cefc243c7e99, type: 3}
     type: 103
@@ -41,15 +42,5 @@ MonoBehaviour:
     value: 1
     style: 0
     subMenu: {fileID: 11400000, guid: 20349cbe360ce0a45aec0fd07d58b090, type: 2}
-    subParameters: []
-    labels: []
-  - name: Boi Go Loco
-    icon: {fileID: 2800000, guid: 82ab53a641de2f1448023168217721eb, type: 3}
-    type: 103
-    parameter:
-      name: 
-    value: 1
-    style: 0
-    subMenu: {fileID: 11400000, guid: d5ae14c463b6b494494c2f5064089632, type: 2}
     subParameters: []
     labels: []
