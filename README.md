@@ -84,12 +84,11 @@ git clone https://github.com/the-bestbois/model-toon.git
 ## Roadmap
 
 - [x] Reorganize file structure to match the asset manager
-- [ ] Remove GoGoLoco
-- [ ] Remove broken scripts
+- [x] Remove GoGoLoco
+- [x] Remove broken scripts
 - [ ] Remove big files (PSDs, etc)
 - [x] Simplify setup scene
-- [ ] Fix and improve action layer
-- [ ] Fix broken gestures
+- [x] Fix and improve action layer
 - [ ] Make gestures modular
 - [ ] Face tracking support
 
