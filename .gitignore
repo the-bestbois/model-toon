@@ -115,9 +115,13 @@ InitTestScene*.unity*
 
 # VRChat packages
 /[Pp]ackages/com.vrchat.*
-/[Pp]ackages/com.vrchat.*
 
 # Dependencies
 /[Pp]ackages/com.poiyomi.*
 /[Pp]ackages/com.vrcfury.*
 /[Pp]ackages/com.bestboiproject.*
+/[Pp]ackages/vrchat.blackstartx.gesture-manager
+/[Pp]ackages/d4rkpl4y3r.d4rkavataroptimizer
+
+# Other
+/[Aa]ssets/VeryAnimation*
